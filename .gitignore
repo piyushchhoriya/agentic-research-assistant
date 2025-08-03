@@ -1,0 +1,42 @@
+# ───────────────────────────────────────────────
+# Python bytecode / metadata
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dylib
+
+# Virtual-environment folders
+.venv/
+env/
+venv/
+
+# Jupyter, VS Code, PyCharm, etc.
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Packaging / distribution
+build/
+dist/
+*.egg-info/
+
+# Logs, test cache, coverage
+*.log
+*.coverage
+htmlcov/
+.cache/
+pytest_cache/
+
+# Secrets & local configs
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Mermaid / draw.io temp exports (if any)
+*.svg.tmp

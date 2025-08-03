@@ -1,0 +1,15 @@
+# --- core libs ---
+crewai[tools]>=0.1.14          # CrewAI + built-in tool set
+openai>=1.25
+langchain>=0.2.0               # orchestrator core
+langchain-community>=0.2.0     # models, tools, loaders
+
+# --- third-party tools & SDKs ---
+tavily-python>=0.3             # web-search API
+pinecone>=4.0                  # vector DB SDK
+
+# --- utils ---
+python-dotenv>=1.0
+pydantic[dotenv]>=2.7
+beautifulsoup4>=4.12           # bs4 meta-pkg name
+pytest>=8.2
